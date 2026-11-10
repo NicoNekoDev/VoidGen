@@ -4,7 +4,7 @@
     <a href="https://discord.gg/PPCBUsE3JC"><img src="https://img.shields.io/discord/1518173141006946374?label=Discord&logo=discord"></a>   
     <a href="https://www.codefactor.io/repository/github/niconekodev/voidgen"><img src="https://img.shields.io/codefactor/grade/github/NicoNekoDev/VoidGen"></a>
     <a href="https://github.com/NicoNekoDev/VoidGen/releases/latest"><img src="https://img.shields.io/github/v/release/NicoNekoDev/VoidGen?label=release&color=success"></a>
-    <a href="https://github.com/NicoNekoDev/VoidGen/releases/latest"><img alt="GitHub all releases" src="https://img.shields.io/github/downloads/NicoNekoDev/VoidGen/total"></a>    
+    <a href="https://github.com/NicoNekoDev/VoidGen/releases/latest"><img alt="GitHub all releases" src="https://img.shields.io/modrinth/dt/voidgen"></a>    
     <a href="https://github.com/NicoNekoDev/VoidGen/blob/master/LICENSE.md"><img src="https://img.shields.io/github/license/NicoNekoDev/VoidGen?label=license&color=success"></a>
 </p>
 
