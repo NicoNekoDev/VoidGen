@@ -41,11 +41,14 @@ public final class VoidGen extends JavaPlugin {
     @Override
     public void onEnable() {
         this.foliaLib = new FoliaLib(this);
-        this.chunkGenVersion = this.setupVoidChunkGen();
+
+        String bukkitVersion = Bukkit.getBukkitVersion().split("-")[0].split("\\.build\\.")[0];
+
+        this.chunkGenVersion = this.setupVoidChunkGen(bukkitVersion);
         if (this.chunkGenVersion == ChunkGenVersion.VERSION_UNKNOWN)
-            this.getLogger().info("Using an unknown version of VoidGen! It will switch to latest version build for.");
+            this.getLogger().info("Version " + bukkitVersion + " is unknown! Switching to compatibility mode.");
         else
-            this.getLogger().info("Using VoidChunkGen: " + this.chunkGenVersion.name());
+            this.getLogger().info("Using VoidChunkGen for version " + bukkitVersion + ".");
 
         SettingsManager.load(this);
 
@@ -68,9 +71,8 @@ public final class VoidGen extends JavaPlugin {
         this.eventManager.terminate();
     }
 
-    private ChunkGenVersion setupVoidChunkGen() {
+    private ChunkGenVersion setupVoidChunkGen(String bukkitVersion) {
         VoidChunkGenInfo annotation;
-        String bukkitVersion = Bukkit.getBukkitVersion().split("-")[0];
 
         annotation = VoidChunkGen_1_8_8.class.getAnnotation(VoidChunkGenInfo.class);
         if (Arrays.asList(annotation.versions()).contains(bukkitVersion)) {
